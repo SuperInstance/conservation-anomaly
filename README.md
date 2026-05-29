@@ -86,3 +86,5 @@ conservation-anomaly fiedler graph.csv --visualize --output partition.png
 ## License
 
 MIT
+
+Part of the [SuperInstance OpenConstruct](https://github.com/SuperInstance/OpenConstruct) ecosystem.
