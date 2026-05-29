@@ -1,0 +1,2 @@
+[console_scripts]
+conservation-anomaly = conservation_anomaly.cli:main

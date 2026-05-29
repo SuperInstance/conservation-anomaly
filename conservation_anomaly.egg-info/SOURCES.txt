@@ -1,0 +1,15 @@
+README.md
+pyproject.toml
+conservation_anomaly/__init__.py
+conservation_anomaly/cli.py
+conservation_anomaly/core.py
+conservation_anomaly/detector.py
+conservation_anomaly/loaders.py
+conservation_anomaly.egg-info/PKG-INFO
+conservation_anomaly.egg-info/SOURCES.txt
+conservation_anomaly.egg-info/dependency_links.txt
+conservation_anomaly.egg-info/entry_points.txt
+conservation_anomaly.egg-info/requires.txt
+conservation_anomaly.egg-info/top_level.txt
+tests/test_core.py
+tests/test_detector.py
